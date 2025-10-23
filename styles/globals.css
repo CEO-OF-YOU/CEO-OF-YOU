@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Deep navy theme */
+:root { --bg:#080a12; --bg2:#0f1220; --card:#101428; --muted:#a9acc3; }
+html,body{ background:linear-gradient(180deg, var(--bg) 0%, #0a0d18 100%); color:white; }
+.container-xxl{ max-width:86rem; margin:0 auto; padding:0 1rem; }
+.card{ border-radius:1rem; background:var(--card); border:1px solid rgba(255,255,255,.06); box-shadow:0 10px 30px rgba(0,0,0,.45); padding:1.25rem; }
+.card-ghost{ border-radius:1rem; background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)); border:1px solid rgba(255,255,255,.06); box-shadow:0 10px 30px rgba(0,0,0,.45); padding:1.25rem; }
+.btn{ display:inline-flex; align-items:center; gap:.5rem; justify-content:center; border-radius:.75rem; padding:.6rem 1rem; background:#2234a6; transition:transform .12s, background .2s; }
+.btn:hover{ background:#17257a; transform:translateY(-1px); }
+.stat{ display:flex; flex-direction:column; gap:.15rem; }
+.stat .label{ font-size:.75rem; color:var(--muted); }
+.stat .value{ font-weight:700; font-size:1.2rem; }
+.pill{ padding:.25rem .5rem; border-radius:.5rem; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.08); }
